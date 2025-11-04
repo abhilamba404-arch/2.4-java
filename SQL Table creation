@@ -1,0 +1,25 @@
+-- Employee Table (Part A)
+CREATE TABLE Employee (
+    EmpID INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(50),
+    Salary DOUBLE
+);
+
+-- Product Table (Part B)
+CREATE TABLE Product (
+    ProductID INT PRIMARY KEY AUTO_INCREMENT,
+    ProductName VARCHAR(50),
+    Price DOUBLE,
+    Quantity INT
+);
+
+-- Student Table (Part C)
+CREATE TABLE student (
+    StudentID INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Marks INT
+);
+INSERT INTO Employee(Name, Salary) VALUES ('Alice', 50000), ('Bob', 60000);
+INSERT INTO Product(ProductName, Price, Quantity) VALUES ('Laptop', 45000, 10), ('Mouse', 500, 50);
+INSERT INTO student(Name, Department, Marks) VALUES ('Nitika', 'CSE', 90), ('Rohan', 'ECE', 85);
